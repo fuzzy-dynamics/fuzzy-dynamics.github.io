@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import octopiLogo from "@/assets/octopi.svg";
 import { Seo } from "@/components/Seo";
 
 const FuzzyDynamics = () => {
@@ -30,31 +29,8 @@ const FuzzyDynamics = () => {
       {/* Content */}
       <main className="pt-28 sm:pt-32 md:pt-40 pb-24 px-4 sm:px-8">
         <div className="max-w-3xl mx-auto">
-          {/* Launch Banner */}
-          <div className="flex justify-center">
-            <Link
-              to="/openscientist"
-              className="inline-flex items-center gap-3 rounded-full bg-muted/40 hover:bg-muted transition-colors pl-2 pr-5 py-2"
-            >
-              <span className="rounded-full bg-muted px-3 py-1 text-xs font-medium tracking-wide">
-                NEW
-              </span>
-              <span className="text-sm sm:text-base flex items-center gap-2">
-                We have launched
-                <span className="inline-flex items-center gap-1.5 leading-none">
-                  <img
-                    src={octopiLogo}
-                    alt="OpenScientist"
-                    className="w-5 h-5 sm:w-6 sm:h-6 shrink-0 translate-y-[1px] sm:translate-y-[2px]"
-                  />
-                  <span className="font-serif leading-none">OpenScientist</span>
-                </span>
-              </span>
-            </Link>
-          </div>
-
           {/* Big Title */}
-          <h1 className="mt-10 sm:mt-14 text-center text-muted-foreground/50 font-thin uppercase leading-[1.05] tracking-[-0.01em] text-[14vw] sm:text-[10vw] md:text-[7vw] lg:text-[80px]">
+          <h1 className="text-center text-muted-foreground/50 font-thin uppercase leading-[1.05] tracking-[-0.01em] text-[14vw] sm:text-[10vw] md:text-[7vw] lg:text-[80px]">
             <span className="block">Machine</span>
             <span className="block">Cognition</span>
           </h1>
@@ -121,19 +97,6 @@ const FuzzyDynamics = () => {
               </p>
               */}
 
-              <p>
-                <Link
-                  to="/openscientist"
-                  className="underline decoration-muted-foreground/40 underline-offset-4 hover:decoration-foreground"
-                >
-                  <span className="font-serif">OpenScientist</span>
-                </Link>
-                , our AI Research Studio, is now in private beta. We built it to
-                run our own research. Now it is quite integral to how we study,
-                plan and run experiments. We are rolling it out to a small group
-                of labs and researchers who we believe will push it the
-                furthest.
-              </p>
               <p>
                 If you or your team are working on hard problems and want early
                 access to what we are building, we would like to hear from you
@@ -245,9 +208,8 @@ const FuzzyDynamics = () => {
                 </summary>
                 <div className="pb-6 sm:pb-8 font-serif text-base sm:text-lg leading-relaxed text-foreground space-y-4">
                   <p>
-                    If you want to work on OpenScientist and help us build the
-                    largest infrastructure for open research, we would love to
-                    hear from you.
+                    If you want to work on research infrastructure, we would
+                    love to hear from you.
                   </p>
                   <p>
                     We want engineers who can operate across the stack
