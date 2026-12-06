@@ -31,8 +31,8 @@ const FuzzyDynamics = () => {
         <div className="max-w-3xl mx-auto">
           {/* Big Title */}
           <h1 className="text-center text-muted-foreground/50 font-thin uppercase leading-[1.05] tracking-[-0.01em] text-[14vw] sm:text-[10vw] md:text-[7vw] lg:text-[80px]">
-            <span className="block">Machine</span>
-            <span className="block">Cognition</span>
+            <span className="block">FUZZY</span>
+            <span className="block">DYNAMICS</span>
           </h1>
 
           {/* Body */}
@@ -45,38 +45,85 @@ const FuzzyDynamics = () => {
               >
                 FYDY
               </a>
-              ) is a frontier AI research company, currently in stealth. We are
-              making cognitive machines that{" "}
-              <span className="underline decoration-muted-foreground/40 underline-offset-4">
-                actively and efficiently learn from experience
-              </span>
-              . We believe that this is the paradigm shift we need for
-              artificial superintelligence (ASI).
+              ) is an AI safety and research company. Our mission is to
+              generalize and democratize superintelligence, so that it belongs
+              to everyone, not a favored few, and advances the pursuit of human
+              liberty and prosperity.
+            </p>
+
+            <div className="space-y-3">
+              <p>
+                We believe the path to artificial superintelligence (ASI) runs
+                through a society of machines that continually learn from their
+                own experience rather than human data. The future of AI must be:
+              </p>
+              <ol className="list-decimal space-y-2 pl-6 sm:pl-8">
+                <li>Orders of magnitude more efficient in data and compute</li>
+                <li>Continually self-improving and self-steered</li>
+                <li>
+                  Universal or over any stream, in any form, through any action
+                </li>
+                <li>
+                  Safely democratized so that it belongs to everyone and not a
+                  favored few
+                </li>
+              </ol>
+            </div>
+
+            <p>
+              To that end, we are scaling latent reasoning, continual
+              reinforcement learning, alignment and self-steering to engineer
+              and discover past the collective reach of our species: from drugs
+              curing autoimmune diseases to robots that build factories in
+              space and raise the first cities beyond Earth.
+            </p>
+
+            <div className="space-y-3">
+              <p>
+                Democratizing superintelligence means giving each of us the
+                freedom to use it in pursuit of what matters to us. It involves
+                pooling our individual agencies to guide the future in a
+                direction that fills each of us with hope and yields advocacy
+                or shared control over what governs us. For that we would
+                definitely need:
+              </p>
+              <ol className="list-decimal space-y-2 pl-6 sm:pl-8">
+                <li>
+                  Economics of intelligence which voids any advantage from
+                  absolute consolidation of compute and knowledge, for example:
+                  <ul className="mt-2 list-disc space-y-2 pl-5 sm:pl-6">
+                    <li>Learning from deployment at the cost of inference.</li>
+                    <li>
+                      Architectures that adapt their compute and grow as they
+                      learn.
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  Large scale infrastructure for arbitrary distillation and an
+                  exchange for data, compute and learning.
+                </li>
+                <li>
+                  Safety and robustness at tremendous scale: preserve fair
+                  intent across noisy or malicious transformations and
+                  preventing misalignment during continued training from
+                  deployment.
+                </li>
+              </ol>
+            </div>
+
+            <p>
+              Even though safe superintelligence is the most important
+              technical problem of our time, we don’t have enough focused and
+              general attempts. We are still very early in the exponential.
+              Thus, it is paramount that we focus on setting up the right
+              socio-economic incentives to guide ourselves and others through
+              the fundamental shifts this technology is to face.
             </p>
 
             <p>
-              Safe ASI is the most important technical problem of our time. It
-              must understand and act on the real world autonomously. It must be
-              cooperative enough to preserve human freedom or agency. Every leap
-              in human history can be tied to the scaling and democratization of
-              a technology. But this one will be the largest shift in how we
-              organize, create and distribute value since agriculture.
-            </p>
-
-            <p>
-              LLMs and the era of scaling data have been remarkable, but they
-              are not sufficient for ASI. Human data is finite and
-              retrospective. Language is far from a complete slice of reality.
-              We don't have continual learning, efficient world models or a
-              principled way to steer agents in open worlds.
-            </p>
-
-            <p>
-              Our founding team includes ICPC World Finalists and Physics &
-              Astronomy Olympiad alumni. We are working with leading researchers
-              across reinforcement learning, world models, robotics and
-              neuroscience. These are the fields we believe converge into
-              machine cognition.
+              We are all in. There is no other problem meaningful enough to
+              absolutely spend ourselves on.
             </p>
           </div>
 
