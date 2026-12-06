@@ -46,7 +46,7 @@ const FuzzyDynamics = () => {
                 FYDY
               </a>
               ) is an AI safety and research company. Our mission is to
-              generalize and democratize superintelligence, so that it belongs
+              generalize and democratize superintelligence so that it belongs
               to everyone, not a favored few, and advances the pursuit of human
               liberty and prosperity.
             </p>
@@ -54,17 +54,24 @@ const FuzzyDynamics = () => {
             <div className="space-y-3">
               <p>
                 We believe the path to artificial superintelligence (ASI) runs
-                through a society of machines that continually learn from their
-                own experience rather than human data. The future of AI must be:
+                through a society of machines that{" "}
+                <span className="underline decoration-muted-foreground/40 underline-offset-4">
+                  continually learn from their own experience
+                </span>{" "}
+                rather than from human-generated data. Future AI systems must be:
               </p>
               <ol className="list-decimal space-y-2 pl-6 sm:pl-8">
-                <li>Orders of magnitude more efficient in data and compute</li>
-                <li>Continually self-improving and self-steered</li>
                 <li>
-                  Universal or over any stream, in any form, through any action
+                  Orders of magnitude more efficient in their use of data and
+                  compute
+                </li>
+                <li>Continually self-improving and self-steering</li>
+                <li>
+                  Universal, capable of learning from any stream, in any form,
+                  through any action
                 </li>
                 <li>
-                  Safely democratized so that it belongs to everyone and not a
+                  Safely democratized so that they belong to everyone and not a
                   favored few
                 </li>
               </ol>
@@ -72,9 +79,9 @@ const FuzzyDynamics = () => {
 
             <p>
               To that end, we are scaling latent reasoning, continual
-              reinforcement learning, alignment and self-steering to engineer
-              and discover past the collective reach of our species: from drugs
-              curing autoimmune diseases to robots that build factories in
+              reinforcement learning, alignment, and self-steering to engineer
+              and discover beyond the collective reach of our species: from drugs
+              that cure autoimmune diseases to robots that build factories in
               space and raise the first cities beyond Earth.
             </p>
 
@@ -82,10 +89,10 @@ const FuzzyDynamics = () => {
               <p>
                 Democratizing superintelligence means giving each of us the
                 freedom to use it in pursuit of what matters to us. It involves
-                pooling our individual agencies to guide the future in a
+                combining our individual agency to guide the future in a
                 direction that fills each of us with hope and yields advocacy
-                or shared control over what governs us. For that we would
-                definitely need:
+                or shared control over what governs us. To achieve this, we
+                need three things.
               </p>
               <ol className="list-decimal space-y-2 pl-6 sm:pl-8">
                 <li>
@@ -100,13 +107,13 @@ const FuzzyDynamics = () => {
                   </ul>
                 </li>
                 <li>
-                  Large scale infrastructure for arbitrary distillation and an
-                  exchange for data, compute and learning.
+                  Large-scale infrastructure for arbitrary distillation and an
+                  exchange for data, compute, and learning.
                 </li>
                 <li>
                   Safety and robustness at tremendous scale: preserve fair
                   intent across noisy or malicious transformations and
-                  preventing misalignment during continued training from
+                  prevent misalignment during continued training from
                   deployment.
                 </li>
               </ol>
@@ -117,7 +124,7 @@ const FuzzyDynamics = () => {
               technical problem of our time, we don’t have enough focused and
               general attempts. We are still very early in the exponential.
               Thus, it is paramount that we focus on setting up the right
-              socio-economic incentives to guide ourselves and others through
+              socioeconomic incentives to guide ourselves and others through
               the fundamental shifts this technology is to face.
             </p>
 
@@ -125,38 +132,6 @@ const FuzzyDynamics = () => {
               We are all in. There is no other problem meaningful enough to
               absolutely spend ourselves on.
             </p>
-          </div>
-
-          {/* Section — Updates */}
-          <div className="mt-10 sm:mt-12">
-            <h2 className="text-2xl sm:text-3xl font-medium">Updates</h2>
-
-            <div className="mt-4 font-serif text-base sm:text-lg leading-relaxed text-foreground space-y-6">
-              {/*
-              <p>
-                Our work is organized around three commitments. <strong>Experience</strong>:
-                learning good representations and rewards continually from streams of interaction,
-                not from static corpora. <strong>Efficiency</strong>: planning and reasoning in
-                latent space with persistent memory, without ignoring the hardware lottery.{" "}
-                <strong>Actively</strong>: building actors, not passive agents — systems that
-                evaluate their own internal states, generate rewards for learning and do new
-                causal discovery rather than only observing.
-              </p>
-              */}
-
-              <p>
-                If you or your team are working on hard problems and want early
-                access to what we are building, we would like to hear from you
-                at{" "}
-                <a
-                  href="mailto:team@fydy.ai"
-                  className="underline decoration-muted-foreground/40 underline-offset-4 hover:decoration-foreground"
-                >
-                  team@fydy.ai
-                </a>
-                .
-              </p>
-            </div>
           </div>
 
           {/* Section — Join us */}
