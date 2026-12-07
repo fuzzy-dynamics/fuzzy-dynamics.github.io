@@ -120,6 +120,17 @@ const FuzzyDynamics = () => {
             </div>
 
             <p>
+              The future must be beautiful. It must not be one in which we
+              reduce the accumulated knowledge of our species to fuel for
+              static machines, leaving us with diminished aspirations and no
+              deeper grasp of the universe.
+              It must be one in which human will prevails, where natural and
+              artificial minds coevolve, each extending the reach of the other,
+              as we uncover the workings of nature and shape matter at scales
+              once unimaginable.
+            </p>
+
+            <p>
               Even though safe superintelligence is the most important
               technical problem of our time, we don’t have enough focused and
               general attempts. We are still very early in the exponential.
@@ -129,8 +140,8 @@ const FuzzyDynamics = () => {
             </p>
 
             <p>
-              We are all in. There is no other problem meaningful enough to
-              absolutely spend ourselves on.
+              We are a young team supported by several pioneers of the field
+              and backed by General Catalyst and Lightspeed.
             </p>
           </div>
 
