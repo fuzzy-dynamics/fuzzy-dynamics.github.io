@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 1236" width="1090" height="1236">
+  <defs>
+    <clipPath id="mark">
+      <path clip-rule="evenodd" d="M307 96 L977 879 L590 906 C480 845 350 795 230 765 C350 815 470 868 565 924 L449 1131 L25 1131 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1090" height="1236" fill="#e9e3df"/>
+  <g clip-path="url(#mark)">
+    <rect width="1090" height="1236" fill="#201e1f"/>
+  </g>
+  <!-- triangle closing the outline into a quadrilateral -->
+  <path fill="#201e1f" d="M595 927 L977 879 L449 1131 Z"/>
+  <path fill="#e9e3df" d="M307 96 C415 330 520 640 602 912 L582 920 L572 910 C500 640 405 340 307 96 Z"/>
+  <path d="M25 1134 H977" stroke="#aaa6a4" stroke-width="4"/>
+</svg>
