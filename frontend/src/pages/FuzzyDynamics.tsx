@@ -55,7 +55,7 @@ const FuzzyDynamics = () => {
                 FYDY
               </a>
               ) is an AI safety and research company. Our mission is to
-              establish and democratize superintelligence to advance our
+              establish and democratize superintelligence to advance
               collective liberty and prosperity.
             </p>
 
