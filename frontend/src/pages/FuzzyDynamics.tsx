@@ -139,8 +139,8 @@ const FuzzyDynamics = () => {
             </p>
 
             <p>
-              We are a young team supported by several pioneers of the field
-              and backed by Lightspeed and General Catalyst.
+              We are a young team backed by Lightspeed and General Catalyst,
+              with the support of several pioneers of the field.
             </p>
 
             <p>
