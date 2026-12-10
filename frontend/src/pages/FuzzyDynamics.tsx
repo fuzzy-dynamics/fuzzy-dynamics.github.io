@@ -55,9 +55,8 @@ const FuzzyDynamics = () => {
                 FYDY
               </a>
               ) is an AI safety and research company. Our mission is to
-              build and democratize superintelligence so that it belongs
-              to everyone, not a favored few, and advances human
-              liberty and prosperity.
+              establish and democratize superintelligence to advance our
+              collective liberty and prosperity.
             </p>
 
             <div className="space-y-3">
@@ -67,7 +66,7 @@ const FuzzyDynamics = () => {
                 <span className="underline decoration-muted-foreground/40 underline-offset-4">
                   continually learn from their own experience
                 </span>{" "}
-                rather than from human-generated data. Future AI systems must be:
+                rather than human data. The future of AI systems must be:
               </p>
               <ol className="list-decimal space-y-2 pl-6 sm:pl-8">
                 <li>
@@ -140,17 +139,17 @@ const FuzzyDynamics = () => {
             </p>
 
             <p>
+              We are a young team supported by several pioneers of the field
+              and backed by Lightspeed and General Catalyst.
+            </p>
+
+            <p>
               Even though safe superintelligence is the most important
               technical problem of our time, we don’t have enough focused and
               general attempts. We are still very early in the exponential.
               Thus, it is paramount that we focus on setting up the right
               socioeconomic incentives to guide ourselves and others through
               the fundamental shifts this technology is to face.
-            </p>
-
-            <p>
-              We are a young team supported by several pioneers of the field
-              and backed by General Catalyst and Lightspeed.
             </p>
           </div>
 
