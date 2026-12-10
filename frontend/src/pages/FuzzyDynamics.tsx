@@ -12,7 +12,7 @@ const FuzzyDynamics = () => {
     >
       <Seo
         title="Fuzzy Dynamics"
-        description="Fuzzy Dynamics is an AI research lab working on machine cognition. Home of OpenScientist, an AI research studio now in private beta."
+        description="Fuzzy Dynamics (FYDY) is an AI safety and research company."
         path="/"
       />
       {/* Top Bar */}
@@ -20,7 +20,6 @@ const FuzzyDynamics = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 py-3 sm:py-4">
           <Link
             to="/"
-            aria-label="Fuzzy Dynamics"
             className="flex w-fit items-center gap-[0.45em] text-[18px] leading-none text-[#201e1f] sm:text-xl sm:leading-none"
             style={{ fontFamily: '"Avenir Next", Inter, "Helvetica Neue", sans-serif' }}
           >
@@ -31,9 +30,7 @@ const FuzzyDynamics = () => {
               height={28}
               className="size-7 shrink-0 sm:size-8"
             />
-            <span className="whitespace-nowrap font-medium">
-              fuzzy dynamics
-            </span>
+            <span className="whitespace-nowrap font-medium">FYDY</span>
           </Link>
         </div>
       </div>
@@ -328,7 +325,7 @@ const FuzzyDynamics = () => {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-border">
+      <footer>
         <div className="container mx-auto px-4 sm:px-8 py-8 max-w-3xl">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
             <div>© 2026 Fuzzy Dynamics</div>

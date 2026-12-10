@@ -14,8 +14,8 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="OpenScientist — AI Research Studio by Fuzzy Dynamics"
-        description="OpenScientist is an AI research studio for scientific discovery. Built by Fuzzy Dynamics to plan, read, and run experiments. Now in private beta."
+        title="AI Research Studio — Fuzzy Dynamics"
+        description="Fuzzy Dynamics (FYDY) is an AI safety and research company."
         path="/openscientist"
       />
       <TopBar />

@@ -22,9 +22,8 @@ const DEFAULT_IMAGE = `${SITE}/og-image.png`;
 const routes = [
   {
     path: "/openscientist",
-    title: "OpenScientist — AI Research Studio by Fuzzy Dynamics",
-    description:
-      "OpenScientist is an AI research studio for scientific discovery. Built by Fuzzy Dynamics to plan, read, and run experiments. Now in private beta.",
+    title: "AI Research Studio — Fuzzy Dynamics",
+    description: "Fuzzy Dynamics (FYDY) is an AI safety and research company.",
   },
   {
     path: "/research",
@@ -36,17 +35,17 @@ const routes = [
     path: "/blog",
     title: "Blog — Fuzzy Dynamics",
     description:
-      "Writing from the Fuzzy Dynamics team on machine cognition, AI research, and OpenScientist.",
+      "Writing from the Fuzzy Dynamics team on machine cognition, AI safety, and research.",
   },
   {
     path: "/pricing",
-    title: "Pricing — OpenScientist by Fuzzy Dynamics",
-    description: "Pricing for OpenScientist, the AI research studio by Fuzzy Dynamics.",
+    title: "Pricing — Fuzzy Dynamics",
+    description: "Pricing for the AI research studio from Fuzzy Dynamics.",
   },
   {
     path: "/privacy",
     title: "Privacy & Security — Fuzzy Dynamics",
-    description: "Privacy and security policy for Fuzzy Dynamics and OpenScientist.",
+    description: "Privacy and security policy for Fuzzy Dynamics.",
   },
 ];
 
