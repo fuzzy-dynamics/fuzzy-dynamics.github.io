@@ -55,15 +55,15 @@ const FuzzyDynamics = () => {
                 FYDY
               </a>
               ) is an AI safety and research company. Our mission is to
-              generalize and democratize superintelligence so that it belongs
-              to everyone, not a favored few, and advances the pursuit of human
+              build and democratize superintelligence so that it belongs
+              to everyone, not a favored few, and advances human
               liberty and prosperity.
             </p>
 
             <div className="space-y-3">
               <p>
-                We believe the path to artificial superintelligence (ASI) runs
-                through a society of machines that{" "}
+                We believe the path to such artificial superintelligence (ASI)
+                runs through a society of machines that{" "}
                 <span className="underline decoration-muted-foreground/40 underline-offset-4">
                   continually learn from their own experience
                 </span>{" "}
