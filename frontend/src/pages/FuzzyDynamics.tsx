@@ -87,7 +87,7 @@ const FuzzyDynamics = () => {
 
             <p>
               To that end, we are scaling latent reasoning, continual
-              reinforcement learning, alignment, and self-steering to engineer
+              reinforcement learning, self-steering, and alignment to engineer
               and discover beyond the collective reach of our species: from drugs
               that cure autoimmune diseases to robots that build factories in
               space and raise the first cities beyond Earth.
