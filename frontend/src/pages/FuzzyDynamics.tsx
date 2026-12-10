@@ -161,6 +161,9 @@ const FuzzyDynamics = () => {
               We are hiring across research, compute and engineering. However,
               there are no hard lines between these. Everyone joins as a member
               of technical staff and works across them as the problem requires.
+            </p>
+
+            <p className="mt-6 font-serif text-base sm:text-lg leading-relaxed text-foreground">
               If you care about safety and have depth in machine learning,
               physics, neuroscience, compute hardware, robotics or any field
               that bears on understanding the world and building intelligence:
