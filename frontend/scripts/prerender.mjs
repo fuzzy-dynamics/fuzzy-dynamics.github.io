@@ -21,6 +21,11 @@ const DEFAULT_IMAGE = `${SITE}/og-image.png`;
 
 const routes = [
   {
+    path: "/addresses",
+    title: "Addresses — Fuzzy Dynamics",
+    description: "Office addresses for Fuzzy Dynamics (FYDY). Find our Bengaluru office on Google Maps.",
+  },
+  {
     path: "/openscientist",
     title: "AI Research Studio — Fuzzy Dynamics",
     description: "Fuzzy Dynamics (FYDY) is an AI safety and research company.",
