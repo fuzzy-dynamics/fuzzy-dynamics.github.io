@@ -5,17 +5,17 @@ import mapsPin from "@/assets/google-maps-pin.png";
 const indiaMapsUrl =
   "https://www.google.com/maps/search/?api=1&query=Table+Space+Godrej+Center+Indiranagar+Bengaluru&query_place_id=ChIJl1-6U7QXrjsR20KsjmuToVE";
 
-export default function Addresses() {
+export default function Address() {
   return (
     <div className="min-h-screen bg-white text-[#201e1f]">
       <Seo
-        title="Addresses — Fuzzy Dynamics"
-        description="Office addresses for Fuzzy Dynamics (FYDY). Find our Bengaluru office on Google Maps."
-        path="/addresses"
+        title="Address — Fuzzy Dynamics"
+        description="Find the address of the Fuzzy Dynamics (FYDY) Bengaluru office and open it in Google Maps."
+        path="/address"
       />
       <FydyHeader />
       <main className="mx-auto max-w-3xl px-4 pt-28 pb-20 sm:px-8 sm:pt-32">
-        <h1 className="mb-10 text-4xl font-medium tracking-tight sm:mb-14 sm:text-5xl">Addresses</h1>
+        <h1 className="mb-10 text-4xl font-medium tracking-tight sm:mb-14 sm:text-5xl">Address</h1>
         <dl className="divide-y divide-neutral-200">
           <div className="grid gap-2 py-6 sm:grid-cols-[8rem_1fr] sm:py-8">
             <dt className="font-semibold">US</dt>

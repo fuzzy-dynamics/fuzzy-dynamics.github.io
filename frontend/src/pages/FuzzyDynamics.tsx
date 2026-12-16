@@ -168,8 +168,8 @@ const FuzzyDynamics = () => {
         <div className="container mx-auto px-4 sm:px-8 py-8 max-w-3xl">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
             <div>© 2026 Fuzzy Dynamics</div>
-            <Link to="/addresses" className="hover:text-foreground transition-colors">
-              Addresses
+            <Link to="/address" className="hover:text-foreground transition-colors">
+              Address
             </Link>
             <a
               href="mailto:team@fydy.ai"
